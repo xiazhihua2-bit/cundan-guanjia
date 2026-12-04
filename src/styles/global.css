@@ -1,0 +1,200 @@
+[data-fs="1"] {
+  --mantine-font-size-xs: 0.625rem;
+  --mantine-font-size-sm: 0.75rem;
+  --mantine-font-size-md: 0.875rem;
+  --mantine-font-size-lg: 1rem;
+  --mantine-font-size-xl: 1.0625rem;
+}
+
+[data-fs="2"] {
+  --mantine-font-size-xs: 0.75rem;
+  --mantine-font-size-sm: 0.875rem;
+  --mantine-font-size-md: 1rem;
+  --mantine-font-size-lg: 1.125rem;
+  --mantine-font-size-xl: 1.25rem;
+}
+
+[data-fs="3"] {
+  --mantine-font-size-xs: 0.8125rem;
+  --mantine-font-size-sm: 1rem;
+  --mantine-font-size-md: 1.125rem;
+  --mantine-font-size-lg: 1.25rem;
+  --mantine-font-size-xl: 1.375rem;
+}
+
+[data-fs="4"] {
+  --mantine-font-size-xs: 0.9375rem;
+  --mantine-font-size-sm: 1.125rem;
+  --mantine-font-size-md: 1.25rem;
+  --mantine-font-size-lg: 1.375rem;
+  --mantine-font-size-xl: 1.5625rem;
+}
+
+[data-fs="5"] {
+  --mantine-font-size-xs: 1rem;
+  --mantine-font-size-sm: 1.1875rem;
+  --mantine-font-size-md: 1.375rem;
+  --mantine-font-size-lg: 1.5625rem;
+  --mantine-font-size-xl: 1.6875rem;
+}
+
+[data-fs] {
+  --badge-fz: var(--mantine-font-size-xs);
+  --sc-font-size: var(--mantine-font-size-sm);
+  --table-font-size: var(--mantine-font-size-sm);
+}
+
+[data-fs] .recharts-cartesian-axis-tick-value {
+  font-size: var(--mantine-font-size-sm) !important;
+}
+
+[data-fs] .recharts-legend-item-text {
+  font-size: var(--mantine-font-size-sm) !important;
+}
+
+[data-fs] .mantine-Badge-label {
+  font-size: var(--mantine-font-size-xs) !important;
+}
+
+/* ========= Sidebar ========= */
+.app-sidebar {
+  width: 240px;
+  height: 100dvh;
+  position: sticky;
+  top: 0;
+  background-color: light-dark(white, var(--mantine-color-dark-8));
+  border-right: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-4));
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  flex-shrink: 0;
+}
+
+.sidebar-brand {
+  padding: 12px 8px;
+  margin-bottom: 24px;
+}
+
+.sidebar-nav {
+  flex: 1;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: light-dark(var(--mantine-color-gray-7), var(--mantine-color-gray-4));
+  font-size: 15px;
+  transition: all 0.15s;
+  width: 100%;
+  text-align: left;
+}
+
+.sidebar-link:hover {
+  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+}
+
+.sidebar-link.active {
+  background-color: var(--mantine-primary-color-light);
+  color: var(--mantine-primary-color-light-color);
+  font-weight: 600;
+}
+
+.sidebar-user {
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-user-email {
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar-logout-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: light-dark(var(--mantine-color-gray-5), var(--mantine-color-gray-6));
+  padding: 4px;
+}
+
+.sidebar-logout-btn:hover {
+  color: var(--mantine-color-red-7);
+}
+
+/* ========= Layouts ========= */
+.app-layout-desktop {
+  display: flex;
+  min-height: 100dvh;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-9));
+}
+
+.app-layout-desktop .app-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.app-layout-mobile {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-9));
+}
+
+.app-layout-mobile .app-content {
+  flex: 1;
+}
+
+/* ========= FAB & inline add (responsive) ========= */
+.fab-container {
+  display: block;
+}
+
+.desktop-add-btn {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  .fab-container {
+    display: none !important;
+  }
+  .desktop-add-btn {
+    display: inline-flex !important;
+  }
+}
+
+/* ========= Calendar month card hover ========= */
+.month-card-hover:hover {
+  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6)) !important;
+}
+
+/* ========= Bottom Nav ========= */
+.bottom-nav-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.bottom-nav-btn.active {
+  color: var(--mantine-primary-color-light-color);
+}
+
+.bottom-nav-btn:not(.active) {
+  color: light-dark(var(--mantine-color-gray-6), var(--mantine-color-gray-5));
+}
