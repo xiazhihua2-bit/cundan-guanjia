@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-github/
+.env
+.env.*
+.token
+*.local
+__pycache__/
